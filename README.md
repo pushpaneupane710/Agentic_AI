@@ -24,13 +24,14 @@ A privacy-first, locally hosted AI assistant built with **Pydantic AI**, **Ollam
 
 ## Project Structure
 
-```text
+
 Agentic_AI/
 ├── app.py            # Streamlit web interface
 ├── agent.py          # Terminal CLI interface
 ├── pyproject.toml    # Project metadata and dependencies
 ├── .gitignore        # Ignores .venv, cache, and local notes.txt
 └── README.md         # Project documentation
+
 
 
 ### Setup & Installation
