@@ -24,6 +24,8 @@ A privacy-first, locally hosted AI assistant built with **Pydantic AI**, **Ollam
 
 ## Project Structure
 
+<img width="320" height="468" alt="image" src="https://github.com/user-attachments/assets/57ca7f49-4a8c-4434-b383-3df7e2c1b047" /> 
+
 
 Agentic_AI/
 ├── app.py            # Streamlit web interface
