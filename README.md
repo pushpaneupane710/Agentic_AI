@@ -27,15 +27,6 @@ A privacy-first, locally hosted AI assistant built with **Pydantic AI**, **Ollam
 <img width="320" height="468" alt="image" src="https://github.com/user-attachments/assets/57ca7f49-4a8c-4434-b383-3df7e2c1b047" /> 
 
 
-Agentic_AI/
-├── app.py            # Streamlit web interface
-├── agent.py          # Terminal CLI interface
-├── pyproject.toml    # Project metadata and dependencies
-├── .gitignore        # Ignores .venv, cache, and local notes.txt
-└── README.md         # Project documentation
-
-
-
 ### Setup & Installation
 1. Install uv.
 
