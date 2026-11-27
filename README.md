@@ -35,7 +35,9 @@ A privacy-first, locally hosted AI assistant built with **Pydantic AI**, **Ollam
 
 ### Clone & Install Dependencies
 `git clone https://github.com/pushpaneupane710/Agentic_AI.git`
+
 `cd Agentic_AI`
+
 `uv sync`
 
 ### Usage
