@@ -37,19 +37,19 @@ Agentic_AI/
 1. Install uv.
 
 2. Install and start Ollama and then pull the local model:
-'''ollama pull qwen3:0.6b'''
+`ollama pull qwen3:0.6b`
 
 ### Clone & Install Dependencies
-git clone https://github.com/pushpaneupane710/Agentic_AI.git
-cd Agentic_AI
-uv sync
+`git clone https://github.com/pushpaneupane710/Agentic_AI.git`
+`cd Agentic_AI`
+`uv sync`
 
 ### Usage
 Run the Streamlit Web App (Recommended)
-´´´uv run streamlit run app.py´´´
+`uv run streamlit run app.py`
 
 Run the Terminal CLI Agent
-´´´uv run agent.py´´´
+`uv run agent.py`
 
 Example Prompts are: 
         "What is the current date and time?"
