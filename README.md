@@ -48,6 +48,7 @@ Run the Terminal CLI Agent
 `uv run agent.py`
 
 Example Prompts are: 
+
         "What is the current date and time?"
 
         "What is 148 + 392?"
