@@ -12,12 +12,12 @@ A privacy-first, locally hosted AI assistant built with **Pydantic AI**, **Ollam
 - **Dual Interfaces:**
   - **Streamlit Web UI (`app.py`)** – Interactive browser chat interface with session-state memory.
   - **Terminal CLI (`agent.py`)** – Lightweight command-line loop for fast local testing.
-- **100% Local Inference:** Powered by Ollama (`qwen3:1.7b`), keeping all prompts, tool outputs, and saved notes on your machine.
+- **100% Local Inference:** Powered by Ollama (`qwen3:0.6b`), keeping all prompts, tool outputs, and saved notes on your machine.
 
 ## Tech Stack
 
 - **Agent Framework:** [Pydantic AI](https://ai.pydantic.dev/)
-- **Local LLM Runtime:** [Ollama](https://ollama.com/) (`qwen3:1.7b`)
+- **Local LLM Runtime:** [Ollama](https://ollama.com/) (`qwen3:0.6b`)
 - **Frontend UI:** [Streamlit](https://streamlit.io/)
 - **Package & Environment Manager:** [uv](https://docs.astral.sh/uv/)
 - **Language:** Python 3.14+
